@@ -2,12 +2,8 @@
   "name": "cricx-multiplayer-server",
   "version": "1.0.0",
   "private": true,
-  "description": "Starter WebSocket matchmaking and room server for CRICX",
+  "description": "Starter WebSocket matchmaking and message relay server for CRICX",
   "main": "server.js",
-  "scripts": {
-    "start": "node server.js"
-  },
-  "dependencies": {
-    "ws": "^8.18.0"
-  }
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.18.0" }
 }
